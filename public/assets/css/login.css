@@ -1,0 +1,41 @@
+        nav>ul li a {
+            text-decoration: none;
+        }
+
+        .txt-beige {
+            color: RGBA(var(--bs-secondary-rgb), var(--bs-link-opacity, 1));
+        }
+
+        .txt-beige:hover {
+            color: #34b7a7;
+        }
+
+        .btn-beige {
+            background-color: var(--accent-color) !important;
+            border-color: #e9e8e6 !important;
+            color: #fff !important;
+            border-radius: 10rem;
+            margin-top: 40px;
+        }
+
+        .btn-beige:hover {
+            /* color: color-mix(in srgb , var(--accent-color) , transparent 25%); */
+            background-color: #34b7a88f !important;
+            border-color: #34b7a88f !important;
+
+        }
+
+        .custom-border:focus {
+            border: 1px solid #34b7a8 !important;
+            box-shadow: none !important;
+        }
+
+        .custom-border:focus {
+            border: 1px solid #34b7a8 !important;
+            box-shadow: none !important;
+            /* لإزالة ظل Bootstrap الأزرق */
+        }
+
+        .no-radius {
+            border-radius: 0 !important;
+        }
